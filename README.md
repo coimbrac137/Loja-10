@@ -1,6 +1,6 @@
 # 🛒 LOJA 10 - Sistema de E-commerce Completo
 
-## 📋 Sobre
+## 📋 Sobre 
 Sistema de loja virtual com login, cadastro, produtos e carrinho de compras.
 
 ## ✅ Funcionalidades
