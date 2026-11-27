@@ -14,7 +14,7 @@ Sistema de loja virtual com login, cadastro, produtos e carrinho de compras.
 - **Backend:** PHP 7.4+
 - **Banco de Dados:** MySQL
 - **Servidor:** XAMPP/WAMP/MAMP
-
+   
 ## 📁 Estrutura do Projeto
 
 **Páginas Principais**
