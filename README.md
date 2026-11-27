@@ -36,7 +36,7 @@ Sistema de loja virtual com login, cadastro, produtos e carrinho de compras.
 Páginas que faltam
 - Página individual do produto
 
-- Página do carrinho
+- Página do carrinho   
 
 - Finalizar compra
 
