@@ -9,7 +9,7 @@ Sistema de loja virtual com login, cadastro, produtos e carrinho de compras.
 - Busca em tempo real
 
            
-## 🛠️ Tecnologias
+## 🛠️ Tecnologias  
 - **Frontend:** HTML5, CSS3, JavaScript
 - **Backend:** PHP 7.4+
 - **Banco de Dados:** MySQL
