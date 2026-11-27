@@ -20,7 +20,7 @@ Sistema de loja virtual com login, cadastro, produtos e carrinho de compras.
 **Páginas Principais**
 - index.html → Login e Cadastro
 - pagina2.html → Loja virtual
-
+    
 **Backend (api/)**
 - config.php → Conexão com MySQL
 - login.php → Autenticar usuário
