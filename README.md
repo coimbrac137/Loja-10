@@ -27,7 +27,7 @@ Sistema de loja virtual com login, cadastro, produtos e carrinho de compras.
 - register.php → Cadastrar usuário
 - logout.php → Encerrar sessão
 
-**Banco de Dados**
+**Banco de Dados**    
 - database.sql → Estrutura das tabelas
 
 **Arquivos Estáticos (assets/)**
