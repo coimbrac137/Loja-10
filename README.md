@@ -4,7 +4,7 @@
 Sistema de loja virtual com login, cadastro, produtos e carrinho de compras.  
      
 ## ✅ Funcionalidades    
-- Login/Cadastro de usuários  
+- Login/Cadastro de usuários    
 - Catálogo de produtos (Descobertas do Dia + Eletrônicos)
 - Busca em tempo real
   
